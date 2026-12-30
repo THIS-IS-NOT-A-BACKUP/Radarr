@@ -86,5 +86,9 @@ namespace NzbDrone.Core.ImportLists.TMDb
         nn,
         [FieldOption(Hint = "Moldovan")]
         mo,
+        [FieldOption(Hint = "Gujarati")]
+        gu,
+        [FieldOption(Hint = "Punjabi")]
+        pa,
     }
 }

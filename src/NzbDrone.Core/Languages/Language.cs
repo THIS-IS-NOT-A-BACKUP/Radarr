@@ -129,6 +129,8 @@ namespace NzbDrone.Core.Languages
         public static Language Mongolian => new Language(56, "Mongolian");
         public static Language Georgian => new Language(57, "Georgian");
         public static Language Irish => new Language(58, "Irish");
+        public static Language Gujarati => new Language(59, "Gujarati");
+        public static Language Punjabi => new Language(60, "Punjabi");
         public static Language Any => new Language(-1, "Any");
         public static Language Original => new Language(-2, "Original");
 
@@ -197,6 +199,8 @@ namespace NzbDrone.Core.Languages
                     Mongolian,
                     Georgian,
                     Irish,
+                    Gujarati,
+                    Punjabi,
                     Any,
                     Original
                 };

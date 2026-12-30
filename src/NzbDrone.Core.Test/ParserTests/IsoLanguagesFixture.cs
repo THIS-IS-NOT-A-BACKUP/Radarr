@@ -172,5 +172,23 @@ namespace NzbDrone.Core.Test.ParserTests
             var result = IsoLanguages.Find(isoCode);
             result.Language.Should().Be(Language.Romanian);
         }
+
+        [TestCase("gu")]
+        [TestCase("guj")]
+        [TestCase("gu-IN")]
+        public void should_return_gujarati(string isoCode)
+        {
+            var result = IsoLanguages.Find(isoCode);
+            result.Language.Should().Be(Language.Gujarati);
+        }
+
+        [TestCase("pa")]
+        [TestCase("pan")]
+        [TestCase("pa-IN")]
+        public void should_return_punjabi(string isoCode)
+        {
+            var result = IsoLanguages.Find(isoCode);
+            result.Language.Should().Be(Language.Punjabi);
+        }
     }
 }

@@ -259,6 +259,16 @@ namespace NzbDrone.Core.Parser
                 languages.Add(Language.Tagalog);
             }
 
+            if (lowerTitle.Contains("gujarati"))
+            {
+                languages.Add(Language.Gujarati);
+            }
+
+            if (lowerTitle.Contains("punjabi"))
+            {
+                languages.Add(Language.Punjabi);
+            }
+
             // Case-sensitive
             var caseSensitiveMatches = CaseSensitiveLanguageRegex.Matches(title);
 
